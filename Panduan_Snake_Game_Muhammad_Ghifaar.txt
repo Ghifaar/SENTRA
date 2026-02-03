@@ -1,0 +1,74 @@
+GAME ULAR (SNAKE GAME PYTHON)
+===========================
+
+1. GAMBARAN UMUM
+Game Ular (Snake Game) merupakan permainan klasik sederhana yang dibuat
+menggunakan bahasa pemrograman Python dengan bantuan library Tkinter
+sebagai tampilan grafis.
+
+Dalam permainan ini, pemain mengendalikan seekor ular yang bergerak
+di dalam arena berbentuk kotak-kotak. Tujuan utama pemain adalah
+mengarahkan ular untuk memakan makanan yang muncul.
+
+Setiap kali makanan dimakan:
+- Skor akan bertambah
+- Panjang tubuh ular akan meningkat
+
+Game ini dibuat sebagai sarana pembelajaran untuk melatih logika,
+penggunaan fungsi, event keyboard, serta konsep game loop dalam Python.
+
+--------------------------------------------------
+
+2. CARA MENJALANKAN GAME
+- Pastikan Python sudah terinstal di komputer.
+- Buka file program bernama snake_game.py.
+- Jalankan program melalui terminal atau command prompt dengan perintah:
+  python snake_game.py
+
+--------------------------------------------------
+
+3. CARA BERMAIN
+- Saat game dimulai, ular akan muncul di posisi awal.
+- Permainan akan berjalan setelah pemain menekan salah satu tombol arah.
+
+Kontrol:
+- Panah Atas    : Bergerak ke atas
+- Panah Bawah   : Bergerak ke bawah
+- Panah Kiri    : Bergerak ke kiri
+- Panah Kanan   : Bergerak ke kanan
+
+--------------------------------------------------
+
+4. ATURAN PERMAINAN
+- Arahkan ular untuk memakan makanan yang muncul di arena.
+- Setiap makanan akan menambah skor dan panjang tubuh ular.
+- Pemain memiliki beberapa nyawa.
+- Jika ular menabrak dinding atau tubuhnya sendiri:
+  - Nyawa akan berkurang
+  - Jika nyawa habis, permainan akan berakhir (GAME OVER)
+
+--------------------------------------------------
+
+5. FITUR GAME
+- Sistem skor
+- Penyimpanan skor tertinggi
+- Sistem nyawa
+- Tombol restart
+- Tampilan grafis sederhana
+- Kontrol menggunakan keyboard
+- Informasi pembuat game
+
+--------------------------------------------------
+
+6. FITUR RESTART
+Tombol restart dapat digunakan untuk mengulang permainan dari awal
+tanpa harus menutup aplikasi.
+
+--------------------------------------------------
+
+7. PEMBUAT
+Nama:
+MUHAMMAD GHIFAAR
+
+==================================================
+SELAMAT BERMAIN DAN SELAMAT BELAJAR PYTHON
